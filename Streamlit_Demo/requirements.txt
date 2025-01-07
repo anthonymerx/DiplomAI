@@ -1,0 +1,4 @@
+streamlit
+websockets==10.4
+nest_asyncio
+requests
