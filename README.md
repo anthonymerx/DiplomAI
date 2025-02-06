@@ -1,7 +1,3 @@
-Below is a draft for a `README.md` file you can use as a starting point. Feel free to customize it based on your specific goals, chosen technologies, and progress.
-
----
-
 # DiplomAI
 
 **DiplomAI** is an open-source project focused on developing a real-time conflict resolution AI assistant. Built using large language models (LLMs), speech recognition, and sentiment analysis, DiplomAI aims to help individuals—especially those who struggle with verbal communication or find themselves in high-stress interactions—navigate difficult conversations effectively. Whether it’s a family argument, a heated exchange after a minor accident, or a confrontation with a bully, DiplomAI aspires to provide on-the-spot guidance to reduce tension, encourage understanding, and foster better communication.
