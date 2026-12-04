@@ -108,4 +108,4 @@ MIT License – This project is open-source. Feel free to adapt and build upon i
 
 ## Author
 
-Anton Soloviev - https://www.upwork.com/freelancers/~01b9d171164a005062
+Anthony Mercer - https://www.upwork.com/freelancers/~01b9d171164a005062
