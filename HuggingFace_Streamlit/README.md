@@ -33,8 +33,9 @@ DiplomAI is an **LLM-powered assistant** designed to help with real-time (or nea
 
 1. **Clone the Repo**  
    ```bash
-   git clone https://github.com/antonsoo/DiplomAI.git
+   git clone https://github.com/anthonymerx/DiplomAI.git
    cd DiplomAI/HuggingFace_Streamlit
+   ```
 
 2. **Create or Edit** `requirements.txt`
 Ensure it contains:
@@ -44,12 +45,14 @@ Ensure it contains:
     nest_asyncio
     requests
     openai
+   ```
 
 (You can add other libraries if needed.)
 
 3. **Install Dependencies**
    ```bash
     pip install -r requirements.txt
+   ```
 
 4. **Set Your OpenAI API Key**
 
@@ -57,13 +60,15 @@ Ensure it contains:
    
    ```bash
     export OPENAI_API_KEY="sk-..."
+   ```
 
-- Or if hosting on Hugging Face Spaces, store it as a secret named `OPENAI_API_KEY.`
+- Or if hosting on Hugging Face Spaces, store it as a secret named `OPENAI_API_KEY`.
 
 5. **Run Streamlit**
 
    ```bash
     streamlit run app.py
+   ```
 
 Then open the local URL (e.g., `http://localhost:8501`) in your browser.
 

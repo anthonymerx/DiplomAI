@@ -57,7 +57,7 @@ Over time, we plan to:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/antonsoo/DiplomAI.git
+   git clone https://github.com/anthonymerx/DiplomAI.git
    cd DiplomAI
    ```
 
